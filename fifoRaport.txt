@@ -1,0 +1,18 @@
+raport FIFO v2 
+
+krok  strona  operacja       status    zawartosc ramek RAM (stan R i M)                  
+-----------------------------------------------------------------------------------------------
+
+1     1       odczyt (R)     FAULT     1(R1M0)  | [pusta] | [pusta]                      
+2     2       odczyt (R)     FAULT     1(R1M0)  | 2(R1M0)  | [pusta]                     
+3     3       zapis (W)      FAULT     1(R1M0)  | 2(R1M0)  | 3(R1M1)                     
+4     4       odczyt (R)     FAULT     4(R1M0)  | 2(R0M0)  | 3(R0M1)                     
+5     2       zapis (W)      HIT       4(R1M0)  | 2(R1M1)  | 3(R0M1)                     
+6     5       odczyt (R)     FAULT     4(R1M0)  | 2(R0M1)  | 5(R1M0)                     
+7     2       odczyt (R)     HIT       4(R1M0)  | 2(R1M1)  | 5(R1M0)                     
+-----------------------------------------------------------------------------------------------
+
+ogolna liczba odwołań: 7
+liczba trafień: 2
+liczba błędó strona: 5
+współczynnik błędów: 71.43%

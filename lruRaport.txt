@@ -1,0 +1,16 @@
+raport LRU 
+
+krok  strona  status    zawartosc ramek RAM                               
+-------------------------------------------------------------------------------------
+1     1       FAULT     1(T1) | [pusta] | [pusta]                         
+2     2       FAULT     1(T1) | 2(T2) | [pusta]                           
+3     3       FAULT     1(T1) | 2(T2) | 3(T3)                             
+4     4       FAULT     4(T4) | 2(T2) | 3(T3)                             
+5     2       HIT       4(T4) | 2(T5) | 3(T3)                             
+6     5       FAULT     4(T4) | 2(T5) | 5(T6)                             
+7     2       HIT       4(T4) | 2(T7) | 5(T6)                             
+-------------------------------------------------------------------------------------
+ogólna liczba odwołań: 7
+liczba traień: 2
+liczba błędów: 5
+współczynnik błędów: 71.42857142857143

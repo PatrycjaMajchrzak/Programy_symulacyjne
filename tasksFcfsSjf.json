@@ -1,0 +1,44 @@
+[
+  {
+    "tasksId": "taskA",
+    "arrivalTime": 0,
+    "burstTime": 15
+  },
+
+  {
+    "tasksId": "taskB",
+    "arrivalTime": 0,
+    "burstTime": 5
+  },
+
+  {
+    "tasksId": "taskC",
+    "arrivalTime": 0,
+    "burstTime": 8
+  },
+
+  {
+    "tasksId": "taskD",
+    "arrivalTime": 0,
+    "burstTime": 3
+  },
+
+  {
+    "tasksId": "taskE",
+    "arrivalTime": 0,
+    "burstTime": 12
+  },
+
+  {
+    "tasksId": "taskF",
+    "arrivalTime": 0,
+    "burstTime": 2
+  },
+
+  {
+    "tasksId": "taskG",
+    "arrivalTime": 0,
+    "burstTime": 13
+  }
+
+]

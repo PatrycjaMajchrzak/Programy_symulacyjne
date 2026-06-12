@@ -1,0 +1,16 @@
+wykres Gantta: 
+| taskA (0-15) | taskB (15-20) | taskC (20-28) | taskD (28-31) | taskE (31-43) | taskF (43-45) | taskG (45-58) 
+
+zadanie        rozpoczęcie    zakonczenie    oczekiwanie    przetwarzanie  
+---------------------------------------------------------------------------
+taskA          0              15             0              15             
+taskB          15             20             15             20             
+taskC          20             28             20             28             
+taskD          28             31             28             31             
+taskE          31             43             31             43             
+taskF          43             45             43             45             
+taskG          45             58             45             58             
+---------------------------------------------------------------------------
+
+średni czas oczekiwania: 26.00
+średni czas przetwarzania: 34.285714285714285
